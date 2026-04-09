@@ -1,0 +1,23 @@
+2026/04/09-14:56:22.760 564 Creating DB E:\1 Bulan 1 Project\3.BotWhatsapp\session\session\Default\IndexedDB\https_web.whatsapp.com_0.indexeddb.leveldb since it was missing.
+2026/04/09-14:56:22.779 564 Reusing MANIFEST E:\1 Bulan 1 Project\3.BotWhatsapp\session\session\Default\IndexedDB\https_web.whatsapp.com_0.indexeddb.leveldb/MANIFEST-000001
+2026/04/09-14:57:04.451 2b08 Level-0 table #5: started
+2026/04/09-14:57:04.512 2b08 Level-0 table #5: 1008042 bytes OK
+2026/04/09-14:57:04.514 2b08 Delete type=0 #3
+2026/04/09-14:57:10.198 564 Level-0 table #7: started
+2026/04/09-14:57:10.258 564 Level-0 table #7: 1199866 bytes OK
+2026/04/09-14:57:10.261 564 Delete type=0 #4
+2026/04/09-14:57:10.266 564 Compacting 1@1 + 1@2 files
+2026/04/09-14:57:10.385 564 Generated table #8@1: 20398 keys, 1223118 bytes
+2026/04/09-14:57:10.385 564 Compacted 1@1 + 1@2 files => 1223118 bytes
+2026/04/09-14:57:10.386 564 compacted to: files[ 0 0 1 0 0 0 0 ]
+2026/04/09-14:57:10.387 564 Delete type=2 #5
+2026/04/09-14:57:10.387 564 Delete type=2 #7
+2026/04/09-15:00:22.365 564 Level-0 table #10: started
+2026/04/09-15:00:22.406 564 Level-0 table #10: 1260597 bytes OK
+2026/04/09-15:00:22.411 564 Delete type=0 #6
+2026/04/09-15:00:37.266 564 Compacting 1@1 + 1@2 files
+2026/04/09-15:00:37.405 564 Generated table #11@1: 28776 keys, 1534687 bytes
+2026/04/09-15:00:37.405 564 Compacted 1@1 + 1@2 files => 1534687 bytes
+2026/04/09-15:00:37.407 564 compacted to: files[ 0 0 1 0 0 0 0 ]
+2026/04/09-15:00:37.407 564 Delete type=2 #8
+2026/04/09-15:00:37.407 564 Delete type=2 #10
